@@ -18,7 +18,7 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。
 (解凍後★★★\Dataset-XML_1-0\Example\Untyped_Data_Example-sdtm\)
 
 ### 作業ディレクトリの変更
-setwd("★★★/Dataset-XML_1-0/Example/Untyped_Data_Example-sdtm")
+ > setwd("★★★/Dataset-XML_1-0/Example/Untyped_Data_Example-sdtm")
 (Rstudio: menu/Session/Set Working Directory/Choose Working Directory)
 
 ### read.dataset.xml によるDataset-XMLの読み込みとデータフレーム化、変数への格納
