@@ -12,11 +12,16 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。
 > install.packages("R4CDISC")
 > library(R4CDISC)
 
-Rstudio: menu/Tools/Install Packages/Pakages:R4CDISC
-
 ### サンプルDataset-XML(Dataset-XML 1.0 ReleasePackage) のダウンロード
 http://www.cdisc.org/system/files/members/standard/dataset_xml_1_0_1_.zip (要log in)
 解凍後★★★\Dataset-XML_1-0\Example\Untyped_Data_Example-sdtm\
+
+Package&Data
+1.□install Dependencies にチェック→installs
+2.Dataset.xmlをCDISC HPからインストール
+3.Example フォルダ クリック
+4.Untyped_Data_Exampleファイルクリック
+Rstudio: menu/Tools/Install Packages/Pakages:R4CDISC
 
 ### 作業ディレクトリの変更
  > setwd("★★★/Dataset-XML_1-0/Example/Untyped_Data_Example-sdtm")
