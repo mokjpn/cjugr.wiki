@@ -25,6 +25,7 @@ Rstudio: menu/Session/Set Working Directory/Choose Working Directory
 
 ### read.dataset.xml によるDataset-XMLの読み込みとデータフレーム化、変数への格納
 > read.dataset.xml("lb.xml","define2-0-0-example-sdtm(2013-11-09).xml")
+
 > lb <= read.dataset.xml("lb.xml","define2-0-0-example-sdtm(2013-11-09).xml")
 
 コード内のスペースは、別の意味に取られなければ、あってもなくてもよい。
