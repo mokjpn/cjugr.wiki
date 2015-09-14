@@ -25,16 +25,18 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。
 
 ### read.dataset.xml によるDataset-XMLの読み込みとデータフレーム化、変数への格納
 > read.dataset.xml("lb.xml","define2-0-0-example-sdtm(2013-11-09).xml")
+
 > lb <= read.dataset.xml("lb.xml","define2-0-0-example-sdtm(2013-11-09).xml")
 
 (コード内のスペースは、別の意味に取られなければ、あってもなくてもよい。)
+
 (変数は小文字を使用する習慣がある。大文字は既にRが使用している可能性があるため。)
 
 ### "$"によるデータフレームからの列の取り出し
 > lb$LBTESTCD
 
 ### subset による行の絞り込み
-> lbs <- subset(lb,LBTESTCD="bili")
+> lbs <- subset(lb,LBTESTCD=="bili")
 
 ### as.numericによる文字列から数値への変換
 > as.numeric(lbs$LBSTRESN)
