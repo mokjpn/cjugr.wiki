@@ -18,9 +18,13 @@ http://www.cdisc.org/system/files/members/standard/dataset_xml_1_0_1_.zip (要lo
 解凍後★★★\Dataset-XML_1-0\Example\Untyped_Data_Example-sdtm\
 
 Package&Data
+
 1. install Dependencies にチェック→installs
+
 2. Dataset.xmlをCDISC HPからインストール
+
 3. Example フォルダ クリック
+
 4. Untyped_Data_Exampleファイルクリック
 
 Rstudio: menu/Tools/Install Packages/Pakages:R4CDISC
