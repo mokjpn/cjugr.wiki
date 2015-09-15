@@ -14,13 +14,15 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。
 
 ### サンプルDataset-XML(Dataset-XML 1.0 ReleasePackage) のダウンロード
 http://www.cdisc.org/system/files/members/standard/dataset_xml_1_0_1_.zip (要log in)
+
 解凍後★★★\Dataset-XML_1-0\Example\Untyped_Data_Example-sdtm\
 
 Package&Data
-1.□install Dependencies にチェック→installs
-2.Dataset.xmlをCDISC HPからインストール
-3.Example フォルダ クリック
-4.Untyped_Data_Exampleファイルクリック
+1. install Dependencies にチェック→installs
+2. Dataset.xmlをCDISC HPからインストール
+3. Example フォルダ クリック
+4. Untyped_Data_Exampleファイルクリック
+
 Rstudio: menu/Tools/Install Packages/Pakages:R4CDISC
 
 ### 作業ディレクトリの変更
@@ -37,7 +39,7 @@ Rstudio: menu/Session/Set Working Directory/Choose Working Directory
 ### read.dataset.xml によるDataset-XMLの読み込みとデータフレーム化、変数への格納
 > read.dataset.xml("lb.xml","define2-0-0-example-sdtm(2013-11-09).xml")
 
-> lb <= read.dataset.xml("lb.xml","define2-0-0-example-sdtm(2013-11-09).xml")
+> lb <- read.dataset.xml("lb.xml","define2-0-0-example-sdtm(2013-11-09).xml")
 
 コード内のスペースは、別の意味に取られなければ、あってもなくてもよい。
 変数は小文字を使用する習慣がある。大文字は既にRが使用している可能性があるため。
