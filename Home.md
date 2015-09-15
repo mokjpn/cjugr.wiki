@@ -9,13 +9,12 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。
 ### Rの起動、プロンプト
 
 ### パッケージ R4CDISC, XMLのインストール
-> install.packages("R4CDISC")
+> install.packages("R4CDISC")  
 > library(R4CDISC)
 
 ### サンプルDataset-XML(Dataset-XML 1.0 ReleasePackage) のダウンロード
-http://www.cdisc.org/system/files/members/standard/dataset_xml_1_0_1_.zip (要log in)
-
-解凍後★★★\Dataset-XML_1-0\Example\Untyped_Data_Example-sdtm\
+http://www.cdisc.org/system/files/members/standard/dataset_xml_1_0_1_.zip (要log in)  
+解凍後★★★\Dataset-XML_1-0\Example\Untyped_Data_Example-sdtm\  
 
 Package&Data
 
