@@ -1,3 +1,7 @@
+Welcome to the cjugr wiki!
+
+CJUG SDTM+R チームの学習成果を書いていくWikiです。/ a Wiki to describe progress of CJUG SDTM+R team
+
 - [[2015年9月会合での記録|Sep2015MeetingLog]]
 - [2015年10月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUGR2015Oct.Rmd)
 
