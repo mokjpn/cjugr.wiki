@@ -1,1 +1,7 @@
-[[Sep2015MeetingLog|2015年9月会合での記録]]
+- [[2015年9月会合での記録|Sep2015MeetingLog]]
+- [2015年10月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUGR2015Oct.Rmd)
+
+### 以後の会合でやってみたいこと
+
+- [ezsummary](https://github.com/haozhu233/ezsummary)を使ったテーブル出力
+- [R AnalyticFlow](http://www.ef-prime.com/products/ranalyticflow/)を使ったデータマネジメント
