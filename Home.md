@@ -4,6 +4,7 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。/ a Wiki to d
 
 - [[2015年9月会合での記録|Sep2015MeetingLog]]
 - [2015年10月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUGR2015Oct.Rmd)
+- [2016年1月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUGR201601.Rmd)
 
 ### 以後の会合でやってみたいこと
 
