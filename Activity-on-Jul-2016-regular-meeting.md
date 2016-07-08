@@ -13,3 +13,8 @@
 - With [Flexdashboard](https://beta.rstudioconnect.com/jmcphers/flexdashboards/flexdashboards.html), how we can make "dashboard" to keep watching on trial data?
 - With [validation](http://www.slideshare.net/MarkVanDerLoo/data-validation-infrastructure-the-validate-package) package, how we can describe data check rules, and re-use the rules on other datasets?
 
+## Discussion
+
+- Now in many small pharmaceutical industry uses SDTM as the RESULT of data management. So major activities on data management is applied for raw data which was extracted directly from the database of EDC system. But that will be cause of difficulty to share, re-use, and standardization of scripts for data management.
+- To promote share, re-use, and standardization of DM works, we will continue to learn the "literature programming" method through the R Markdown.
+- The "validation" package's idea of separating "data check rules" from the scripts is interesting, so we will try to use it inside our future scripts.
