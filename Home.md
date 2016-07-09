@@ -6,7 +6,7 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。/ a Wiki to d
 - [2015年10月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUGR2015Oct.Rmd)
 - [2016年1月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUGR201601.Rmd)
 - [2016年3月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUGR201603.Rmd)
-- [2016年7月会合で使うメモ](https://github.com/mokjpn/cjugr/wiki/Activity-on-Jul-2016-regular-meeting)
+- [2016年7月会合での記録](https://github.com/mokjpn/cjugr/wiki/Activity-on-Jul-2016-regular-meeting)
 
 ### 以後の会合でやってみたいこと
 
