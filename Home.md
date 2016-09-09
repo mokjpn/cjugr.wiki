@@ -13,6 +13,12 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。/ a Wiki to d
 
 - [共立出版 ドキュメント・プレゼンテーション生成](http://www.kyoritsu-pub.co.jp/bookdetail/9784320123724)
 
+### 空間統計 参考文献
+- [共立出版 地理空間データ分析](http://www.kyoritsu-pub.co.jp/bookdetail/9784320019270)
+
+### ただ地図にデータを重ねたいならこちらがお手軽
+- [Leaflet for R](https://rstudio.github.io/leaflet/)
+
 ### 以後の会合でやってみたいこと
 
 - [ezsummary](https://github.com/haozhu233/ezsummary)を使ったテーブル出力
