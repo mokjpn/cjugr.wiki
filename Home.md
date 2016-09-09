@@ -21,6 +21,7 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。/ a Wiki to d
 
 ### 以後の会合でやってみたいこと
 
+- [R AnalyticFlow](http://www.ef-prime.com/products/ranalyticflow/)を使ったデータマネジメント: Done!
 - [ezsummary](https://github.com/haozhu233/ezsummary)を使ったテーブル出力
-- [R AnalyticFlow](http://www.ef-prime.com/products/ranalyticflow/)を使ったデータマネジメント
 - [broom](https://github.com/dgrtwo/broom)を使った多数の回帰分析結果の一覧表示
+- [validation](https://github.com/data-cleaning/validate)を使ったデータ検査
