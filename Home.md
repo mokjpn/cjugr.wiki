@@ -9,6 +9,10 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。/ a Wiki to d
 - [2016年7月会合での記録](https://github.com/mokjpn/cjugr/wiki/Activity-on-Jul-2016-regular-meeting)
 - [2016年9月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUG201609Summary.Rpres)
 
+### R markdown 参考文献
+
+- [共立出版 ドキュメント・プレゼンテーション生成](http://www.kyoritsu-pub.co.jp/bookdetail/9784320123724)
+
 ### 以後の会合でやってみたいこと
 
 - [ezsummary](https://github.com/haozhu233/ezsummary)を使ったテーブル出力
