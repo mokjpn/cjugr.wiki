@@ -8,6 +8,7 @@ CJUG SDTM+R チームの学習成果を書いていくWikiです。/ a Wiki to d
 - [2016年3月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUGR201603.Rmd)
 - [2016年7月会合での記録](https://github.com/mokjpn/cjugr/wiki/Activity-on-Jul-2016-regular-meeting)
 - [2016年9月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUG201609Summary.Rpres)
+- [2016年10月会合での記録](https://github.com/mokjpn/cjugr/blob/master/CJUG201610Summary.Rpres)
 
 ### R markdown 参考文献
 
